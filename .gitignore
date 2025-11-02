@@ -1,0 +1,8 @@
+node_modules/
+auth/
+.env
+*.log
+.DS_Store
+data/firstTimeUsers.json
+package-lock.json
+yarn.lock
